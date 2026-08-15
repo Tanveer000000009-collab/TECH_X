@@ -72,11 +72,15 @@
     <nav class="sticky top-0 z-40 bg-white/80 dark:bg-slate-900/80 glass-card border-b border-slate-200 dark:border-slate-800">
       <div class="max-w-4xl mx-auto px-4 h-20 flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <!-- GITHUB IMAGE - CHANGE THIS URL -->
-          <img src="https://github.com/Tanveer000000009-collab/TECH_X/blob/main/Tanveer.jpg" 
+          <!-- ✅ FIXED: Raw GitHub URL -->
+          <img src="https://raw.githubusercontent.com/Tanveer000000009-collab/TECH_X/main/Tanveer.jpg" 
                alt="Tech_x Logo" 
-               class="w-12 h-12 rounded-full ring-2 ring-fak-500 shadow-[0_0_15px_rgba(0,229,255,0.3)] relative z-10" 
-               onerror="this.src='https://via.placeholder.com/48/00E5FF/000000?text=T'" />
+               class="w-12 h-12 rounded-full ring-2 ring-fak-500 shadow-[0_0_15px_rgba(0,229,255,0.3)] relative z-10 object-cover" 
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+          <!-- Fallback letter if image fails -->
+          <div class="w-12 h-12 rounded-full ring-2 ring-fak-500 shadow-[0_0_15px_rgba(0,229,255,0.3)] bg-gradient-to-r from-fak-600 to-fak-500 flex items-center justify-center text-black font-bold text-xl hidden">
+            T
+          </div>
           <div class="relative z-10">
             <h1 class="text-xl md:text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-fak-500 to-blue-500">
               Tech_x
@@ -410,7 +414,7 @@
               ${recordsHtml}
             </div>
             
-            <!-- Credit Line - Changed to Tech_x -->
+            <!-- Credit Line -->
             <div class="bg-slate-50 dark:bg-slate-900 px-6 py-3 border-t border-slate-200 dark:border-slate-800 text-center">
               <p class="text-[10px] font-mono text-slate-400 dark:text-slate-500">
                 Data Provided by <span class="text-fak-500 font-bold">Tech_x</span> &bull; Premium Resolution Service
